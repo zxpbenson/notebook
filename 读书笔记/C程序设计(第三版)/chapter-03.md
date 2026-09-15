@@ -108,13 +108,13 @@ void main()
 <td><pre>1 x 8^2 + 2 x 8^1 + 3 x 8^0 = 83</pre></td>
 </tr>
 <tr>
-<td>-11</td>
+<td>-011</td>
 <td><pre>-(1 x 8^1 + 1 x 8^0) = -9</pre></td>
 </tr>
 <tr>
 <td rowspan=2>十六进制</td>
 <td rowspan=2>以0x开头</td>
-<td>0123</td>
+<td>0x123</td>
 <td><pre>1 x 16^2 + 2 x 16^1 + 3 x 16^0 = 291</pre></td>
 </tr>
 <tr>
